@@ -84,13 +84,10 @@ I’m an IT Engineering student at **PVGCOET Pune** who enjoys turning ideas and
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 October 2026 - To: 31 October 2026
+From: 16 December 2026 - To: 23 December 2026
 
-Python                     8 hrs 54 mins         ████████████████▓░░░░░░░░   66.97 %
-Markdown                   2 hrs 15 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.02 %
-TypeScript                 32 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 %
-Text                       29 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 %
-Other                      17 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.18 %
+Go      5 hrs                 █████████████████████████   99.82 %
+Other   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 %
 ```
 
 <!--END_SECTION:waka-->

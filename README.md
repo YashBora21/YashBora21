@@ -84,11 +84,13 @@ I’m an IT Engineering student at **PVGCOET Pune** who enjoys turning ideas and
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 December 2026 - To: 27 December 2026
+From: 21 December 2026 - To: 28 December 2026
 
-Go     3 hrs 15 mins         ████████████████████████▒   96.69 %
-Text   6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.20 %
-Git    0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
+Go           2 hrs 49 mins         ██████████████████████▓░░   91.09 %
+Text         6 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 %
+YAML         5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
+Git Config   2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.54 %
+Other        1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.04 %
 ```
 
 <!--END_SECTION:waka-->
